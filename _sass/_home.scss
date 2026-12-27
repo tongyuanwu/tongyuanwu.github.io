@@ -84,11 +84,11 @@ article > .profile .more-info {
 
 @media (min-width: 768px) {
   article > .profile {
-    width: 26%;
+    width: 23%;
   }
 
   .home-interests {
-    width: calc(74% - 1rem);
+    width: calc(77% - 1rem);
   }
 }
 
@@ -456,7 +456,7 @@ article > .profile .more-info {
   article > .profile.float-left {
     float: none !important;
     margin: 0 auto 1.75rem !important;
-    max-width: 290px;
+    max-width: 255px;
     width: 100%;
 
     .more-info {
