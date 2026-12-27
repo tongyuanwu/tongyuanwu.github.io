@@ -749,25 +749,40 @@ footer.sticky-bottom {
     li {
       margin-bottom: 2rem;
 
+      .publication-entry {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+
+        @media (min-width: 576px) {
+          grid-template-columns: clamp(136px, 17%, 170px) minmax(0, 1fr);
+          column-gap: 30px;
+        }
+      }
+
       .publication-details {
         align-self: center;
         min-width: 0;
         overflow-wrap: anywhere;
+
+        &:only-child {
+          grid-column: 1 / -1;
+        }
       }
 
       .abbr {
-        @media (max-width: 575.98px) {
-          max-width: 16rem;
-          margin-bottom: 1rem;
-        }
+        min-width: 0;
+        width: 100%;
+        max-width: 170px;
 
         figure {
-          margin-bottom: 0;
+          margin: 0;
         }
 
         .preview {
           display: block;
           width: 100%;
+          max-width: 170px;
           height: auto;
         }
 
