@@ -747,16 +747,35 @@ footer.sticky-bottom {
     margin-top: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 2rem;
 
-      .preview {
+      .publication-details {
+        align-self: center;
+        min-width: 0;
+        overflow-wrap: anywhere;
       }
 
       .abbr {
-        margin-bottom: 0.5rem;
+        @media (max-width: 575.98px) {
+          max-width: 16rem;
+          margin-bottom: 1rem;
+        }
+
+        figure {
+          margin-bottom: 0;
+        }
+
+        .preview {
+          display: block;
+          width: 100%;
+          height: auto;
+        }
 
         abbr {
           display: inline-block;
+          line-height: 1.25;
+          white-space: normal;
+          overflow-wrap: anywhere;
           background-color: var(--global-theme-color);
           margin-bottom: 0.5rem;
           color: var(--global-card-bg-color) !important;
@@ -778,6 +797,12 @@ footer.sticky-bottom {
 
       .title {
         font-weight: bolder;
+        line-height: 1.4;
+        margin-bottom: 0.25rem;
+
+        @media (min-width: 768px) {
+          font-size: 1.125rem;
+        }
       }
 
       .author {
